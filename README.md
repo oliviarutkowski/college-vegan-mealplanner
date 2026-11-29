@@ -2,7 +2,7 @@
 
 ## Project Summary
 A Java command-line program designed for college students to easily generate weekly vegan and plant based meal prep plans, based on available dorm/apartment kitchen equipment
-(ex: microwave or mini-fridge only), as well as budget goals. The output will also include a grocery shopping list to save time and money.
+(ex: microwave or mini-fridge only), as well as budget goals. The output will also include an ingredient shopping list to save time and money.
 
 ## MVP (Minimum Viable Product)
 - **Command Line Interface:** Prompts users for budget, current ingredients, and available equipment.
