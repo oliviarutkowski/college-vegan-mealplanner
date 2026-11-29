@@ -3,24 +3,151 @@
     "name": "Microwave Chickpea Curry",
     "prepMinutes": 10,
     "proteinGrams": 18,
+    "servings": 2,
+    "costEstimate": 4.50,
     "equipment": ["microwave"],
     "ingredients": [
       { "name": "chickpeas", "quantity": 1, "unit": "can" },
       { "name": "coconut milk", "quantity": 0.5, "unit": "can" },
       { "name": "curry powder", "quantity": 1, "unit": "tbsp" }
     ]
-  }
-]
-
-[
+  },
   {
     "name": "Coconut Chia Seed Pudding",
     "prepMinutes": 5,
     "proteinGrams": 12,
+    "servings": 2,
+    "costEstimate": 4.00,
     "equipment": ["refrigerator"],
-    "ingredients:" [
-      { "name": "coconut milk", "quantity:" 1, "unit": "can" },
-      { "name": "chia seeds", "quantity": 0.5, "unit": "cup" },
+    "ingredients": [
+      { "name": "coconut milk", "quantity": 1, "unit": "can" },
+      { "name": "chia seeds", "quantity": 0.5, "unit": "cup" }
+    ]
+  },
+  {
+    "name": "Peanut Butter Overnight Oats",
+    "prepMinutes": 5,
+    "proteinGrams": 14,
+    "servings": 1,
+    "costEstimate": 1.75,
+    "equipment": ["refrigerator"],
+    "ingredients": [
+      { "name": "rolled oats", "quantity": 0.5, "unit": "cup" },
+      { "name": "soy milk", "quantity": 1, "unit": "cup" },
+      { "name": "peanut butter", "quantity": 2, "unit": "tbsp" },
+      { "name": "banana", "quantity": 1, "unit": "each" }
+    ]
+  },
+  {
+    "name": "Black Bean Burrito Wrap",
+    "prepMinutes": 10,
+    "proteinGrams": 20,
+    "servings": 2,
+    "costEstimate": 5.00,
+    "equipment": [],
+    "ingredients": [
+      { "name": "tortilla", "quantity": 2, "unit": "each" },
+      { "name": "black beans", "quantity": 1, "unit": "can" },
+      { "name": "salsa", "quantity": 0.5, "unit": "cup" },
+      { "name": "avocado", "quantity": 1, "unit": "each" }
+    ]
+  },
+  {
+    "name": "Microwave Tofu Scramble",
+    "prepMinutes": 8,
+    "proteinGrams": 22,
+    "servings": 2,
+    "costEstimate": 4.00,
+    "equipment": ["microwave"],
+    "ingredients": [
+      { "name": "firm tofu", "quantity": 1, "unit": "block" },
+      { "name": "nutritional yeast", "quantity": 2, "unit": "tbsp" },
+      { "name": "turmeric", "quantity": 0.5, "unit": "tsp" },
+      { "name": "spinach", "quantity": 1, "unit": "cup" }
+    ]
+  },
+  {
+    "name": "Red Lentil Veggie Soup",
+    "prepMinutes": 30,
+    "proteinGrams": 24,
+    "servings": 3,
+    "costEstimate": 5.50,
+    "equipment": ["stove"],
+    "ingredients": [
+      { "name": "red lentils", "quantity": 1, "unit": "cup" },
+      { "name": "vegetable broth", "quantity": 4, "unit": "cup" },
+      { "name": "carrot", "quantity": 2, "unit": "each" },
+      { "name": "onion", "quantity": 1, "unit": "each" },
+      { "name": "garlic", "quantity": 2, "unit": "clove" }
+    ]
+  },
+  {
+    "name": "Peanut Noodle Bowl",
+    "prepMinutes": 15,
+    "proteinGrams": 16,
+    "servings": 2,
+    "costEstimate": 5.00,
+    "equipment": ["stove"],
+    "ingredients": [
+      { "name": "rice noodles", "quantity": 8, "unit": "oz" },
+      { "name": "peanut butter", "quantity": 3, "unit": "tbsp" },
+      { "name": "soy sauce", "quantity": 2, "unit": "tbsp" },
+      { "name": "frozen broccoli", "quantity": 2, "unit": "cup" }
+    ]
+  },
+  {
+    "name": "Hummus Veggie Sandwich",
+    "prepMinutes": 5,
+    "proteinGrams": 13,
+    "servings": 1,
+    "costEstimate": 2.50,
+    "equipment": [],
+    "ingredients": [
+      { "name": "whole wheat bread", "quantity": 2, "unit": "slice" },
+      { "name": "hummus", "quantity": 3, "unit": "tbsp" },
+      { "name": "cucumber", "quantity": 0.5, "unit": "each" },
+      { "name": "spinach", "quantity": 1, "unit": "cup" }
+    ]
+  },
+  {
+    "name": "Microwave Sweet Potato and Black Beans",
+    "prepMinutes": 12,
+    "proteinGrams": 15,
+    "servings": 2,
+    "costEstimate": 3.50,
+    "equipment": ["microwave"],
+    "ingredients": [
+      { "name": "sweet potato", "quantity": 2, "unit": "each" },
+      { "name": "black beans", "quantity": 1, "unit": "can" },
+      { "name": "salsa", "quantity": 0.25, "unit": "cup" }
+    ]
+  },
+  {
+    "name": "Chickpea Salad Sandwich",
+    "prepMinutes": 10,
+    "proteinGrams": 17,
+    "servings": 2,
+    "costEstimate": 4.00,
+    "equipment": [],
+    "ingredients": [
+      { "name": "chickpeas", "quantity": 1, "unit": "can" },
+      { "name": "vegan mayo", "quantity": 3, "unit": "tbsp" },
+      { "name": "whole wheat bread", "quantity": 4, "unit": "slice" },
+      { "name": "celery", "quantity": 1, "unit": "stalk" }
+    ]
+  },
+  {
+    "name": "Edamame Fried Rice",
+    "prepMinutes": 20,
+    "proteinGrams": 19,
+    "servings": 2,
+    "costEstimate": 4.50,
+    "equipment": ["stove"],
+    "ingredients": [
+      { "name": "cooked rice", "quantity": 2, "unit": "cup" },
+      { "name": "edamame", "quantity": 1, "unit": "cup" },
+      { "name": "frozen mixed vegetables", "quantity": 1, "unit": "cup" },
+      { "name": "soy sauce", "quantity": 2, "unit": "tbsp" }
     ]
   }
 ]
