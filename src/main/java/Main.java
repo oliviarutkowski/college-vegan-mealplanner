@@ -32,6 +32,9 @@ public class Main {
         System.out.print("Max prep time (minutes): ");
         int maxTime = Integer.parseInt(sc.nextLine().trim());
 
+        System.out.print("Max budget per recipe (dollars): ");
+        double budget = Double.parseDouble(sc.nextLine().trim().replace("$", ""));
+
         System.out.print("Equipment you have (comma separated, or 'none'): ");
         Set<String> equipment = parseList(sc.nextLine());
 
@@ -42,24 +45,41 @@ public class Main {
         List<Recipe> matches = recipes.stream()
                 .filter(r -> r.proteinGrams >= minProtein)
                 .filter(r -> r.prepMinutes <= maxTime)
+                .filter(r -> r.costEstimate <= budget)
                 .filter(r -> equipment.containsAll(r.equipment))
                 .sorted(Comparator.comparingInt((Recipe r) -> countOwned(r, have)).reversed())
                 .collect(Collectors.toList());
 
-        // 4. Print results
+        // 4. Build the results text (printed to the terminal AND saved to a file)
         if (matches.isEmpty()) {
-            System.out.println("\nNo recipes match. Try lowering protein or raising time.");
+            System.out.println("\nNo recipes match. Try lowering protein, raising time, or raising budget.");
             return;
         }
 
-        System.out.println("\nRecipes that match:");
+        StringBuilder out = new StringBuilder();
+        out.append("Recipes that match:\n");
         for (Recipe r : matches) {
             List<String> missing = new ArrayList<>();
             for (Ingredient i : r.ingredients) {
                 if (!have.contains(i.name)) missing.add(i.name);
             }
-            System.out.println("\n" + r.name + " (" + r.prepMinutes + " min, " + r.proteinGrams + "g protein)");
-            System.out.println("  Need to buy: " + (missing.isEmpty() ? "nothing!" : String.join(", ", missing)));
+            out.append("\n").append(r.name)
+               .append(" (").append(r.prepMinutes).append(" min, ")
+               .append(r.proteinGrams).append("g protein, about $")
+               .append(String.format("%.2f", r.costEstimate)).append(")\n");
+            out.append("  Need to buy: ")
+               .append(missing.isEmpty() ? "nothing!" : String.join(", ", missing))
+               .append("\n");
+        }
+
+        System.out.println("\n" + out);
+
+        // 5. Export to a text file
+        System.out.print("Save these results to a file? (y/n): ");
+        if (sc.nextLine().trim().equalsIgnoreCase("y")) {
+            Path file = Path.of("data/mealplan.txt");
+            Files.writeString(file, out.toString());
+            System.out.println("Saved to " + file);
         }
     }
 
