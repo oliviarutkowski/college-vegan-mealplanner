@@ -20,5 +20,5 @@ A Java command-line program designed for college students to easily generate wee
 - **Data Storage:** Local JSON files
   
 ## Relevant Docs
-- [Eisenhower Matrix using draw.io platform](EisenhowerMatrixOliviaRutkowskiGoogleDocs.pdf)
-- [System Diagram](flowchartOliviacs193.drawio.png)
+- [Eisenhower Matrix](EisenhowerMatrix.pdf)
+- [System Diagram using draw.io platform](flowchartOliviacs193.drawio.png)
