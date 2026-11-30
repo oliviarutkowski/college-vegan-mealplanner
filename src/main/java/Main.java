@@ -10,12 +10,12 @@ import com.google.gson.reflect.TypeToken;
 
 public class Main {
     public static void main(String[] args) throws Exception {
-       
+       // Load recipes from the JSON file into a recipe list
         Reader reader = Files.newBufferedReader(Path.of("data/recipes.json"));
         List<Recipe> recipes = new Gson().fromJson(reader, new TypeToken<List<Recipe>>() {}.getType());
         reader.close();
 
-       
+       //ask the user for their preferences
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Minimum protein (grams): ");
@@ -33,7 +33,7 @@ public class Main {
         System.out.print("Ingredients you already have (comma separated, or 'none'): ");
         List<String> have = toList(sc.nextLine());
 
-        
+        //check each recipe against the user's preferences and print the results
         String results = "";
         for (Recipe r : recipes) {
             boolean matches = r.proteinGrams >= minProtein
@@ -42,7 +42,7 @@ public class Main {
                     && equipment.containsAll(r.equipment);
 
             if (!matches) {
-                continue; 
+                continue; //skip this recipe if it doesn't match the user's preferences
             }
 
            
@@ -58,14 +58,14 @@ public class Main {
             results += "  Need to buy: " + (missing.isEmpty() ? "nothing!" : String.join(", ", missing)) + "\n";
         }
 
-       
+       // Print the results 
         if (results.isEmpty()) {
             System.out.println("\nNo recipes match. Try lowering protein, raising time, or raising budget.");
             return;
         }
         System.out.println("\nRecipes that match:" + results);
 
-        
+        // ask if the user wants to save them to a file, and export
         System.out.print("Save these results to a file? (y/n): ");
         if (sc.nextLine().trim().equalsIgnoreCase("y")) {
             Files.writeString(Path.of("data/mealplan.txt"), results);
@@ -73,7 +73,7 @@ public class Main {
         }
     }
 
-   
+   //// Turns "microwave, refrigerator" into a list
     static List<String> toList(String line) {
         List<String> list = new ArrayList<>();
         for (String item : line.split(",")) {
