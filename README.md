@@ -22,3 +22,4 @@ A Java command-line program designed for college students to easily generate wee
 ## Relevant Docs
 - [Eisenhower Matrix](EisenhowerMatrix.pdf)
 - [System Diagram using draw.io platform](flowchartOliviacs193.drawio.png)
+- [Youtube Video Walkthrough](https://www.youtube.com/watch?v=BtUWkKzbwgk)
